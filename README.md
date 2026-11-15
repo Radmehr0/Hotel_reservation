@@ -150,19 +150,28 @@ g++ -std=c++17 -Wall -Wextra -I include src/*.cpp -o hotel_reservation
 
 On Windows, both commands work in an MSYS2 UCRT64 terminal.
 
-## Current limitations
+[//]: # (## Current limitations)
 
-- The booking window is fixed to **March 1–7, 2026**, with 20 rooms and up to 4 guests per room.
-- The number of nights is calculated from the day of the month only, so stays can't cross into another month.
-- Reservations live in memory only and are lost when the program exits.
+[//]: # ()
+[//]: # (- The booking window is fixed to **March 1–7, 2026**, with 20 rooms and up to 4 guests per room.)
 
-## Roadmap
+[//]: # (- The number of nights is calculated from the day of the month only, so stays can't cross into another month.)
 
-- [ ] Menu-driven interface (book / cancel / look up / calendar / quit)
-- [ ] Save and load reservations from a file
-- [ ] Configurable date range and proper date arithmetic
-- [ ] Room types and pricing
-- [ ] Unit tests
+[//]: # (- Reservations live in memory only and are lost when the program exits.)
+
+[//]: # ()
+[//]: # (## Roadmap)
+
+[//]: # ()
+[//]: # (- [ ] Menu-driven interface &#40;book / cancel / look up / calendar / quit&#41;)
+
+[//]: # (- [ ] Save and load reservations from a file)
+
+[//]: # (- [ ] Configurable date range and proper date arithmetic)
+
+[//]: # (- [ ] Room types and pricing)
+
+[//]: # (- [ ] Unit tests)
 
 ## License
 
